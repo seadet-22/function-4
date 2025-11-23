@@ -1,0 +1,21 @@
+// İki tam ədəd daxil edin, onların cəmini, fərqini, hasilini və bölməsini hesablayın.  
+#include <iostream>
+using namespace std;
+
+void hesabla(int a, int b) {
+    cout << "Cəm: " << a + b << endl;
+    cout << "Fərq: " << a - b << endl;
+    cout << "Hasil: " << a * b << endl;
+    cout << "Bölmə: " << (float)a / b << endl;
+}
+
+int main() {
+    int x, y;
+    
+    cout << "Iki eded daxil edin: ";
+    cin >> x >> y;
+
+    hesabla(x, y);
+
+    return 0;
+}
